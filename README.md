@@ -1,4 +1,4 @@
-## I'm Byunghyun Mo 
+## Byunghyun Mo 
 
 M.S. student in Information & Communication Engineering at **Hannam University** (Daejeon, Korea),
 working in the **Advanced Bio-integrated Electronics Lab (ABEL)**.
