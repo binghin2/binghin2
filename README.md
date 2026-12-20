@@ -13,13 +13,9 @@ working in the **Advanced Bio-integrated Electronics Lab (ABEL)**.
 - **B. H. Mo**, H. H. Jung, "Development of a CNN-based Landscape Recognition and LED Mask Interaction System," *Proceedings of KIIT Conference*, 2025. *(Silver Award)*
 
 ### ✍️ Blog
-**[binghin2.github.io](https://binghin2.github.io)** — AI·데이터·연구 기록 ([RSS](https://binghin2.github.io/rss.xml))
-<!-- YouTube 채널 링크 자리: 주소가 정해지면 여기에 추가 -->
+**[binghin2.github.io](https://binghin2.github.io)** 
 
-**Latest posts**
-<!-- BLOG-POSTS:START -->
-- [AI 논문에서 사라진 단어, delve](https://binghin2.github.io/posts/delve/) · 2026-12-20
-<!-- BLOG-POSTS:END -->
+
 
 ### 📫 Contact
 20264035@gm.hannam.ac.kr
